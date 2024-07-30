@@ -28,6 +28,10 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 1. Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery with low or no cloud cover % will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
 2. Prepare a point geometry shapefile with only an ID attribute. Specify the same coordinate for the Point Shapefile as the Input Image.
 3. Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice. Using Bare Areas samples from another Imagery may result to wrong results since conditions change from time to time.
+
+![image](https://github.com/user-attachments/assets/38e8f21e-6714-4628-96c7-7398dcb16162)
+
+
 4. Expand the **Segmentation** tool group
 5. Double Click on the **Tent Extraction** tool to run
 
