@@ -30,6 +30,10 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 3. Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice.
 4. Expand the **Segmentation** tool group
 5. Double Click on the **Tent Extraction** tool to run
+
+![image](https://github.com/user-attachments/assets/c65c216e-50b9-4ffb-8732-04070b7e5cd2)
+
+
 6. Follow the Prompt to input your Image and Bare Areas file.
 7. If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
 
