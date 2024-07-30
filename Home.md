@@ -1,4 +1,7 @@
 Welcome to the IDP-Sites-Mapping-Toolbox wiki!
+# Use Case
+Rapid Mapping of Tent Structures within Internally Displaced Persons (IDP) Camps. It is a semi-Automatic approach as the user may be required to sample at least 20 areas and to post process the output to ensure it conforms to the required accuracy.
+
 # Installation
 1. Download and install QGIS from the official [website.](https://qgis.org/)
 2. Open the QGIS application.
@@ -69,4 +72,14 @@ The following Post Processing is recommended
 2. Clip to Known IDP Areas
 3. Compute a difference with Known buildings especially in previously built up areas. A buildings layer can be retrieved from Open Street Map. However, care has to be taken to ensure the accuracy of the building layer. This step may not be required in Greenfield sites.
 4. Split Geomtries
+5. Regularize geometries through the process of Rectanglify.
+
+# Limitation
+1. A large storage space is required as the image size increases.
+2. The accuracy degrades as the Image Size increases
+
+# RoadMap
+1. The limitations will be filled in V2 as steps to plug in the Segment Anything Machine Learning Model into the pipeline is ongoing.
+2. Edge detection is ongoing by ensuring edges area detected even as the distinction between background and foreground degrades in some areas.
+
 
