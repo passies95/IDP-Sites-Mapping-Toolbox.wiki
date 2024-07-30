@@ -16,5 +16,20 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 
 ![image](https://github.com/user-attachments/assets/f9d66ca8-be49-4eee-a400-a41592d72c4e)
 
+# Configure
+1. Ensure your Pc is connected to a stable internet connection
+2. Expand the tool group Configure to access the **Configure IDP Sites Mapping Tools**
+3. Right Click on the Tool --> Execute or Double Click on tool to run the tool. 
+4. This will begin to download and install the required dependencies. 
+5. Once finalized, the tools will be ready to run.
+6. On the event you run into an installation error, a manual installation of the required dependencies through **OSGEO** may be required.
 
+# Identify the IDP Areas
+Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
+Prepare a point file with only an ID attribute. 
+Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice.
+Expand the **Segmentation** tool group
+Double Click on the **Tent Extraction** tool to run
+Follow the Prompt to input your Image and Bare Areas file.
+If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
 
