@@ -14,3 +14,7 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 9. From the Installed Plugins, activate your **Processing** Toolbox
 10. The Plugin will be added as a provider named **IDP Sites Mapping** within your **Processing** Toolbox
 
+![image](https://github.com/user-attachments/assets/f9d66ca8-be49-4eee-a400-a41592d72c4e)
+
+
+
