@@ -25,9 +25,9 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 6. On the event you run into an installation error, a manual installation of the required dependencies through **OSGEO** may be required.
 
 # Identify the IDP Areas
-1. Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
-2. Prepare a point file with only an ID attribute. 
-3. Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice.
+1. Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery with low or no cloud cover % will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
+2. Prepare a point geometry shapefile with only an ID attribute. Specify the same coordinate for the Point Shapefile as the Input Image.
+3. Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice. Using Bare Areas samples from another Imagery may result to wrong results since conditions change from time to time.
 4. Expand the **Segmentation** tool group
 5. Double Click on the **Tent Extraction** tool to run
 
@@ -35,5 +35,28 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 
 
 6. Follow the Prompt to input your Image and Bare Areas file.
-7. If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
+
+![image](https://github.com/user-attachments/assets/e1b04ea4-aaa5-4007-9f04-1bec8a071eb7)
+
+
+7. Click Run to begin processing
+8. Once finalized, a layer for the structures will be output in your qgis window.
+
+![image](https://github.com/user-attachments/assets/787f8161-d64b-4859-883c-749649902ea9)
+
+
+9. Post process the layer to ensure accuracy.
+10. Should you run into an error, check the logs to understand the error source.
+
+![image](https://github.com/user-attachments/assets/190a517b-6bab-40b7-a3eb-6cbe00f84eec)
+
+
+11. If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
+
+# Post Processing
+The following Post Processing is recommended
+1. Fix Geomtries
+2. Clip to Known IDP Areas
+3. Compute a difference with Known buildings especially in previously built up areas. A buildings layer can be retrieved from Open Street Map. However, care has to be taken to ensure the accuracy of the building layer. This step may not be required in Greenfield sites.
+4. Split Geomtries
 
