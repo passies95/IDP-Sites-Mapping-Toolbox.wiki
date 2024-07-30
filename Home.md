@@ -71,8 +71,13 @@ The following Post Processing is recommended
 1. Fix Geomtries
 2. Clip to Known IDP Areas
 3. Compute a difference with Known buildings especially in previously built up areas. A buildings layer can be retrieved from Open Street Map. However, care has to be taken to ensure the accuracy of the building layer. This step may not be required in Greenfield sites.
-4. Split Geomtries
-5. Regularize geometries through the process of Rectanglify.
+4. Split Geomtries.
+5. Delete Holes.
+6. Regularize geometries through the process of Rectanglify.
+
+![image](https://github.com/user-attachments/assets/ca683455-0023-47ef-b943-ce262777e251)
+
+
 
 # Limitation
 1. A large storage space is required as the image size increases.
