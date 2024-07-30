@@ -56,6 +56,10 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 
 ![image](https://github.com/user-attachments/assets/c4771d94-e3dc-4058-9d8d-f0e06df88bc0)
 
+![image](https://github.com/user-attachments/assets/e6f8fb42-c936-4c53-a725-a8b8d740cca6)
+
+![image](https://github.com/user-attachments/assets/bd09f9f0-b1b3-49f9-a86e-c97bf2db370a)
+
 
 11. If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
 
