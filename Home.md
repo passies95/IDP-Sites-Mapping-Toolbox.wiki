@@ -25,11 +25,11 @@ Welcome to the IDP-Sites-Mapping-Toolbox wiki!
 6. On the event you run into an installation error, a manual installation of the required dependencies through **OSGEO** may be required.
 
 # Identify the IDP Areas
-Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
-Prepare a point file with only an ID attribute. 
-Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice.
-Expand the **Segmentation** tool group
-Double Click on the **Tent Extraction** tool to run
-Follow the Prompt to input your Image and Bare Areas file.
-If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
+1. Prepare your High resolution Imagery. This tool assumes a True Color 3 channel imagery will be used. An image of 20,000 * 20,000 is recommended. Although larger images may be processed, the accuracy greatly degrades and the storage spaces, processing time and compute resources required increases.
+2. Prepare a point file with only an ID attribute. 
+3. Manually Sample from your image points to be considered as bare areas. At least 20 points distributed across your image will suffice.
+4. Expand the **Segmentation** tool group
+5. Double Click on the **Tent Extraction** tool to run
+6. Follow the Prompt to input your Image and Bare Areas file.
+7. If you have Known IDP Areas polygon layer, use the second tool **Tent Extraction for Known Areas**
 
