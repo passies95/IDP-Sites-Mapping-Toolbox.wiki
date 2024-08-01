@@ -13,9 +13,13 @@ Rapid Mapping of Tent Structures within Internally Displaced Persons (IDP) Camps
 
 ![image](https://github.com/user-attachments/assets/666b28bc-8a21-4ef7-b81d-6e569ff49859)
 
-8. Once the plugin has been installed click on _**Close**_
-9. From the Installed Plugins, activate your **Processing** Toolbox
-10. The Plugin will be added as a provider named **IDP Sites Mapping** within your **Processing** Toolbox
+8. Plugin will install the required python dependencies. Ensure that you have a stable internet connection
+
+![image](https://github.com/user-attachments/assets/461bc7d8-50b7-44a9-8844-db68fb2f4c15)
+
+9. Once the plugin has been installed click on _**Close**_
+10. From the Installed Plugins, activate your **Processing** Toolbox
+11. The Plugin will be added as a provider named **IDP Sites Mapping** within your **Processing** Toolbox
 
 ![image](https://github.com/user-attachments/assets/f9d66ca8-be49-4eee-a400-a41592d72c4e)
 
