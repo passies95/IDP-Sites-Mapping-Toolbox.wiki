@@ -28,7 +28,13 @@ Rapid Mapping of Tent Structures within Internally Displaced Persons (IDP) Camps
 
 ![image](https://github.com/user-attachments/assets/a6f4f091-66ce-46b8-a8ae-21df9f06b8a9)
 
-2. Ensure that **Grass GIS** provider which is preinstalled with your Qgis Installation is activated by going to **Plugins --> Manage and Install Plugin --> Installed Plugins, search for Grass and make sure the checkbox besides it is checked**.
+2. Ensure that **Grass GIS** provider which is preinstalled with your Qgis Installation is activated by going to **Plugins --> Manage and Install Plugin --> Installed Plugins, search for Grass and make sure the checkbox besides it is checked** as shown below.
+
+![image](https://github.com/user-attachments/assets/290279ea-a9f9-496b-9379-4ee370e87f23)
+
+
+
+**These configuration steps are only required if the installation failed during plugin installation**
 3. Ensure your Pc is connected to a stable internet connection
 4. Expand the tool group Configure to access the **Configure IDP Sites Mapping Tools**
 5. Right Click on the Tool --> Execute or Double Click on tool to run the tool. 
