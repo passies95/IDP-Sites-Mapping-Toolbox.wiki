@@ -24,7 +24,10 @@ Rapid Mapping of Tent Structures within Internally Displaced Persons (IDP) Camps
 ![image](https://github.com/user-attachments/assets/f9d66ca8-be49-4eee-a400-a41592d72c4e)
 
 # Configure
-1. Ensure the **Orfeo Toolbox** is activated on your qgis as shown in the instructions at the [link](https://www.orfeo-toolbox.org/CookBook/QGISInterface.html)
+1. Ensure the **Orfeo Toolbox** is activated on your qgis as shown in the instructions at the [link](https://www.orfeo-toolbox.org/CookBook/QGISInterface.html). Your Orfeo settings in your processing settings should look similar to 
+
+![image](https://github.com/user-attachments/assets/a6f4f091-66ce-46b8-a8ae-21df9f06b8a9)
+
 2. Ensure that **Grass GIS** provider which is preinstalled with your Qgis Installation is activated by going to **Plugins --> Manage and Install Plugin --> Installed Plugins, search for Grass and make sure the checkbox besides it is checked**.
 3. Ensure your Pc is connected to a stable internet connection
 4. Expand the tool group Configure to access the **Configure IDP Sites Mapping Tools**
