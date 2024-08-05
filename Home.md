@@ -96,10 +96,11 @@ The following Post Processing is recommended
 
 # Limitation
 1. A large storage space is required as the image size increases.
-2. The accuracy degrades as the Image Size increases
+2. The accuracy degrades as the Image Size increases.
+3. Some of the resultant geometries may be slightly disfigured when compared to the actual shape on the Image especially in areas with occlusions such as shadows that may make only part of the building visible.
 
 # RoadMap
 1. The limitations will be filled in V2 as steps to plug in the Segment Anything Machine Learning Model into the pipeline is ongoing.
-2. Edge detection is ongoing by ensuring edges area detected even as the distinction between background and foreground degrades in some areas.
+2. Edge detection is ongoing by ensuring edges area detected even as the distinction between background and foreground degrades in some areas. These have to be corrected during Quality Checks.
 
 
